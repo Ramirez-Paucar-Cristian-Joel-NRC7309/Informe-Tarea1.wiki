@@ -1,14 +1,21 @@
-INFORME TAREA N1
-1. OBJETIVOS:<p>
-OBJETIVOS GENERALES:<p>
--Analizar y comprender tanto el S.I y la notación científica para así poder expresar cantidades correctamente.<p>
--Utilizar la notación de ingeniera para poder expresar cantidades grandes y pequeñas.<p>
--Reconocer y Analizar la estructura del átomo y sus cargas eléctricas.<p>
--Analizar y Realizar correctamente características tanto de voltaje, corriente y resistencia como mediciones de circuitos básicos.<p>
-OBJETIVOS ESPECIFICOS:<p>	
-
-
-2. MARCO TEORICO:<p>
+                                                                 INFORME TAREA N1 
+                                                     
+UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE <p>
+Departamento de Eléctrica y Electrónica <p>                                                    
+**Nombre**: Cristian Ramírez <p>
+**Carrera**: Electrónica y Automatización <p>
+**Materia**: Fundamentos de Circuitos Eléctricos <p>
+**NRC**: 7309 <p>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+## 1. OBJETIVOS:<p>
+**OBJETIVOS GENERALES:**<p>
+- Analizar y comprender tanto el S.I y la notación científica e ingeniería para así poder expresar cantidades correctamente.<p>
+- Reconocer y Analizar la estructura del átomo y sus cargas eléctricas.<p>
+- Analizar y Realizar correctamente características tanto de voltaje, corriente y resistencia como mediciones de circuitos básicos.<p>
+**OBJETIVOS ESPECIFICOS:**<p>	
+- Comprender y expresar los SI en cantidades eléctricas para diversas formas por medio de la notación científica, notación para ingeniería y 
+prefijos métricos para así obtener medidas exactas.
+- Determinas el concepto sobre circuitos eléctricos o cargas eléctricas a la vez definir correctamente el voltaje, la resistencia y asi poder realizar cálculos y mediciones correctamente.
+## 2. MARCO TEORICO:<p>
 Capítulo 1: Cantidades y Unidades<p>
 1.1. Unidades de medición<p>
 ![Mapa 1](https://user-images.githubusercontent.com/105667399/168942771-6a1ea39a-072c-4563-bf36-77c5d07f2548.png) <p>
@@ -41,7 +48,7 @@ Capítulo 2: Voltaje, Corriente y Resistencia <p>
 ![7](https://user-images.githubusercontent.com/105667399/168958878-fef09bb9-03bc-4cf1-86ff-2e990d991729.png) <p>
 
 
-3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS O PROBLEMAS <p>
+## 3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS O PROBLEMAS <p>
 Capítulo 1: Cantidades y Unidades<p>
 Problemas (ejercicios pares) <p>
 SECCIÓN 1–2 Notación científica <p>
@@ -65,7 +72,7 @@ SECCIÓN 1–3 Notación de ingeniería y prefijos métricos <p>
 18.Multiplique los números siguientes y exprese cada resultado en notación de ingeniería. <p>
 ![9](https://user-images.githubusercontent.com/105667399/169023233-65b760c4-27d6-4fee-8770-2e5f11a950cf.png) <p>
 20.Exprese cada número del problema 13 en ohms por medio de un prefijo métrico. <p>
-![10](https://user-images.githubusercontent.com/105667399/169023266-cc7ee5a2-2bff-42d9-8078-e0d8cf5afc9a.png) <p>
+![20](https://user-images.githubusercontent.com/105667399/169152131-abbb36dd-212f-4dfd-a5d4-e71cf9ea0772.png) <p>
 22.Exprese cada uno de los siguientes números como una cantidad precedida por un prefijo métrico. <p>
 ![11](https://user-images.githubusercontent.com/105667399/169023306-57946d04-1440-45f1-8325-a42d97ee011d.png) <p>
 24.Exprese cada una de las cantidades siguientes por medio de prefijos métricos. <p>
@@ -100,7 +107,7 @@ SECCIÓN 2–4 Fuentes de voltaje y de corriente <p>
 18.¿En qué principio se basan los generadores eléctricos? <p>
 Respuesta: En la inducción electromagnética. <p>
 20.Cierta fuente de corriente proporciona 100 mA a 1 kΩ de carga. Si la resistencia disminuye a 500Ω ¿Cuál es la corriente en la carga? <p>
-
+![20 1](https://user-images.githubusercontent.com/105667399/169153831-b8b4dcf1-6934-4b9f-af2c-950686bc3871.png) <p>
 SECCIÓN 2–5 Resistores <p>
 22.Encuentre las resistencias mínima y máxima dentro de los límites de tolerancia para cada resistor del problema 21. <p>
 ![23](https://user-images.githubusercontent.com/105667399/169027776-16a51ff8-c1c7-4427-bd44-c1bd107ee0c5.png) <p>
@@ -109,7 +116,7 @@ SECCIÓN 2–5 Resistores <p>
 26.Determine la resistencia y la tolerancia de cada uno de los siguientes resistores de 5 bandas: <p>
 ![25](https://user-images.githubusercontent.com/105667399/169027976-d9f4f09f-9b2f-45cb-bdd1-3b2c8d22e494.png) <p>
 28.El contacto ajustable de un potenciómetro lineal se coloca en el centro mecánico de su ajuste. Si la resistencia total es de 1000Ω, ¿cuál es la resistencia entre cada terminal y el contacto ajustable? <p>
-
+Respuesta: La resistencia de cada terminal  es de 500Ω <p>
 30.Determine la resistencia y la tolerancia de cada resistor rotulado como sigue: <p>
 ![26](https://user-images.githubusercontent.com/105667399/169028117-97815aec-614e-430d-b1d7-f902837d57cb.png) <p>
 SECCIÓN 2–6 El circuito eléctrico <p>
@@ -130,12 +137,10 @@ SECCIÓN 2–7 Mediciones de circuito básicas <p>
 ![32](https://user-images.githubusercontent.com/105667399/169029824-8d281f1c-553b-4884-8249-51133ab4d52f.png) <p>
 46.¿Cuál es la resolución máxima de un multímetro digital de 4 1/2 dígitos? <p>
  Respuesta: En un multímetro de ciertos dígitos mencionados nos muestra hasta 19.999 soluciones. <p>
-
-
-4. VIDEO <p>
-5. CONCLUSIONES:<p>
+## 4. VIDEO <p>
+## 5. CONCLUSIONES:<p>
 Las recomendaciones que se debe tener es que cuando se trabaje con electricidad, siempre debe considerare primero la seguridad. Ya que es un elemento que hay que tenerlo mucho respeto.
-6. BIBLIOGRAFÍA <p>
+##6. BIBLIOGRAFÍA <p>
 
 
 
