@@ -16,7 +16,7 @@ Departamento de Eléctrica y Electrónica <p>
 prefijos métricos para así obtener medidas exactas.
 - Determinas el concepto sobre circuitos eléctricos o cargas eléctricas a la vez definir correctamente el voltaje, la resistencia y asi poder realizar cálculos y mediciones correctamente.
 ## 2. MARCO TEORICO:<p>
-Capítulo 1: Cantidades y Unidades<p>
+**Capítulo 1: Cantidades y Unidades**<p>
 1.1. Unidades de medición<p>
 ![Mapa 1](https://user-images.githubusercontent.com/105667399/168942771-6a1ea39a-072c-4563-bf36-77c5d07f2548.png) <p>
 1.2. Notación Científica<p>
@@ -27,7 +27,7 @@ Cálculos con potencias de diez <p>
 ![3](https://user-images.githubusercontent.com/105667399/168951579-b75990b8-067f-4051-9698-8342042be842.png) <p>
 1.4. Conversiones de unidades métricas <p>
 ![4](https://user-images.githubusercontent.com/105667399/168953959-3df43df3-5730-4dca-88bc-33f4722c9af9.png)  <p>
-Capítulo 2: Voltaje, Corriente y Resistencia <p>
+**Capítulo 2: Voltaje, Corriente y Resistencia** <p>
 2.1. Estructura Atómica <p>
 ![mapa 5](https://user-images.githubusercontent.com/105667399/168860001-aa7f594c-09ba-4a67-8521-4f99fad0c887.png) <p>
 ![mapa 6](https://user-images.githubusercontent.com/105667399/168860198-259bf638-de62-42a8-b119-8820d18449c3.png) <p>
@@ -38,7 +38,7 @@ Capítulo 2: Voltaje, Corriente y Resistencia <p>
 2.4. Fuentes de voltaje y de corriente <p>
 ![mapa 8](https://user-images.githubusercontent.com/105667399/168860628-19f71db0-b671-46f2-bfb6-9a51a4cfa6da.png) <p>
 2.5. Resistores <p>
-![mapa 9](https://user-images.githubusercontent.com/105667399/168860728-18a405f8-7b42-4cbd-b480-86879524a7fc.png) <p>
+![resistores](https://user-images.githubusercontent.com/105667399/169162234-47393f31-0ff1-40f7-9050-ea2d48a752d9.png) <p>
 ![mapa 10](https://user-images.githubusercontent.com/105667399/168860789-d61a575b-6275-4853-b49f-8e06d1779378.png) <p>
 2.6. El circuito eléctrico <p>
 ![mapa 11](https://user-images.githubusercontent.com/105667399/168860851-f4e22d2d-db0d-4165-ae4f-aab20592568b.png) <p>
@@ -71,7 +71,7 @@ SECCIÓN 1–3 Notación de ingeniería y prefijos métricos <p>
 ![8](https://user-images.githubusercontent.com/105667399/169023200-5ca96a4c-3fd3-4180-890e-83551bdbeb03.png) <p>
 18.Multiplique los números siguientes y exprese cada resultado en notación de ingeniería. <p>
 ![9](https://user-images.githubusercontent.com/105667399/169023233-65b760c4-27d6-4fee-8770-2e5f11a950cf.png) <p>
-20.Exprese cada número del problema 13 en ohms por medio de un prefijo métrico. <p>
+20.Exprese cada número del problema 13 en ohm por medio de un prefijo métrico. <p>
 ![20](https://user-images.githubusercontent.com/105667399/169152131-abbb36dd-212f-4dfd-a5d4-e71cf9ea0772.png) <p>
 22.Exprese cada uno de los siguientes números como una cantidad precedida por un prefijo métrico. <p>
 ![11](https://user-images.githubusercontent.com/105667399/169023306-57946d04-1440-45f1-8325-a42d97ee011d.png) <p>
@@ -133,15 +133,17 @@ SECCIÓN 2–7 Mediciones de circuito básicas <p>
 ![30](https://user-images.githubusercontent.com/105667399/169029750-b9164554-b739-42f4-b24a-df4ecee27ef2.png) <p>
 42.Muestre la colocación apropiada de los voltímetros para medir el voltaje a través de cada resistor presente en la figura 2-70. <p>
 ![31](https://user-images.githubusercontent.com/105667399/169029787-13f3cc2e-6bf8-4d9f-858b-58559facc256.png) <p>
-44.¿Cuánta resistencia está midiendo el ohmmetro de la figura 2-75? <p>
+44.¿Cuánta resistencia está midiendo el óhmetro de la figura 2-75? <p>
 ![32](https://user-images.githubusercontent.com/105667399/169029824-8d281f1c-553b-4884-8249-51133ab4d52f.png) <p>
 46.¿Cuál es la resolución máxima de un multímetro digital de 4 1/2 dígitos? <p>
  Respuesta: En un multímetro de ciertos dígitos mencionados nos muestra hasta 19.999 soluciones. <p>
 ## 4. VIDEO <p>
 ## 5. CONCLUSIONES:<p>
-Las recomendaciones que se debe tener es que cuando se trabaje con electricidad, siempre debe considerare primero la seguridad. Ya que es un elemento que hay que tenerlo mucho respeto.
-##6. BIBLIOGRAFÍA <p>
-
+- Las recomendaciones que se debe tener es que cuando se trabaje con electricidad, siempre debe considerare primero la seguridad. Ya que es un elemento que hay que tenerlo mucho respeto. <p>
+- Que para tener unos cálculos correctos se debe aprender y saber las diferentes formulas que se tiene en  el capitulo 1 que trataba de unidades de medición como en el capitulo 2 de voltaje, corriente y resistencia a su vez conocer sus definiciones básicas para tener un mejor control sobre los temas mencionados. <p>
+- También es recomendable que los símbolos de medición deben ser puestos correctamente para evitar cálculos erróneos al momento de realizar algun tipo de formulación de problema. <p>
+## 6. BIBLIOGRAFÍA <p>
+- Thomas L. Floyd, Principios de Circuitos Eléctricos Octava Edición, 2007
 
 
 
